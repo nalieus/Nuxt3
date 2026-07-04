@@ -1,4 +1,4 @@
-# horyu/userscripts
+# kiritan_singing
 
 このリポジトリは、作ったユーザースクリプトを（追加できる内容であれば）適当に追加していくところです。
 
@@ -32,7 +32,7 @@ SoundCloud で指定回数繰り返したら次の曲に移るようにします
 
 質問箱の質問テキストを画像の下に追加します。個別の質問ページのみ対応。
 
-![ScreenShot](https://raw.githubusercontent.com/horyu/userscripts/master/imgs/PeingNetImageToText.png)
+![ScreenShot](https://raw.githubusercontent.com/horyu/kiritan_singing/master/imgs/PeingNetImageToText.png)
 
 ---
 
@@ -42,7 +42,7 @@ SoundCloud で指定回数繰り返したら次の曲に移るようにします
 
 論文検索サイト [Dimensions](https://app.dimensions.ai/discover/publication) で `View PDF` か `Open Access` に該当する article 要素をハイライトします。
 
-![ScreenShot](https://raw.githubusercontent.com/horyu/userscripts/master/imgs/Highlight-Dimensions.png)
+![ScreenShot](https://raw.githubusercontent.com/horyu/kiritan_singing/master/imgs/Highlight-Dimensions.png)
 
 ---
 
@@ -71,7 +71,7 @@ SoundCloud で指定回数繰り返したら次の曲に移るようにします
 
 ニコニコ漫画（ニコニコ静画）のヘッダーに、左右クリックでページスクロールするボタンと次エピソードへの移動ボタンを追加します。左右キーの入力でページスクロールする機能も入ってます。
 
-![ScreenShot](https://raw.githubusercontent.com/horyu/userscripts/master/imgs/NicoManga-ScrollButton.png)
+![ScreenShot](https://raw.githubusercontent.com/horyu/kiritan_singing/master/imgs/NicoManga-ScrollButton.png)
 
 
 ---
@@ -182,7 +182,7 @@ TwitterでタイムラインのツイートDIVが初出現・再出現するた�
 
 [ニコニコ超検索](https://gokulin.info/search/)の検索結果から動画のプレイリストを作成し、ニコニコ動画で連続再生します。拡張機能のメニューからプレイリストを空にできます。
 
-![ScreenShot](https://raw.githubusercontent.com/horyu/userscripts/master/imgs/nico-playlist-player.png)
+![ScreenShot](https://raw.githubusercontent.com/horyu/kiritan_singing/master/imgs/nico-playlist-player.png)
 
 ### Nico Super Search Month Increment Helper
 
